@@ -8,7 +8,7 @@ faust/
 ├── env.sh               <- puts the local Faust install on your PATH
 ├── tools/render.sh      <- .dsp  ->  .wav   (offline rendering)
 ├── tools/render.cpp     <- the tiny "architecture file" used by render.sh
-├── examples/01..13_*.dsp + rendered .wav
+├── examples/01..14_*.dsp + rendered .wav
 └── song/
     ├── night_drive.dsp + night_drive.wav
     └── bwv565.dsp + score files + bwv565.wav
@@ -24,7 +24,7 @@ aplay examples/01_hello.wav
 ```
 
 Every example and song already ships with its rendered `.wav`, so you can listen before installing anything:
-[01 hello](examples/01_hello.wav) · [09 drums](examples/09_drum_machine.wav) · [10 acid bass](examples/10_acid_bass.wav) · [13 effects](examples/13_effects_and_mixing.wav) · [Night Drive](song/night_drive.wav) · [BWV 565](song/bwv565.wav)
+[01 hello](examples/01_hello.wav) · [09 drums](examples/09_drum_machine.wav) · [10 acid bass](examples/10_acid_bass.wav) · [13 effects](examples/13_effects_and_mixing.wav) · [14 motor](examples/14_motor.wav) · [Night Drive](song/night_drive.wav) · [BWV 565](song/bwv565.wav)
 
 Or paste any `.dsp` file into the [Faust IDE](https://faustide.grame.fr) to hear it live, no install.
 
